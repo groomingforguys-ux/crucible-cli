@@ -12,6 +12,8 @@
   "files": [
     "bin/",
     "lib/",
+    "skills/",
+    ".mcp.json",
     "LICENSE",
     "README.md",
     "SKILL.md",

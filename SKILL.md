@@ -13,14 +13,14 @@ Run these directly via `npx crucible-cli` or the `crucible-mcp` MCP server:
 
 1. **Market Snapshot & Benchmarks:**
    ```bash
-   npx crucible-cli snapshot SPY --market US --json
-   npx crucible-cli snapshot RELIANCE --market INDIA --json
+   npx crucible-quant-cli snapshot SPY --market US --json
+   npx crucible-quant-cli snapshot RELIANCE --market INDIA --json
    ```
    MCP tool: `get_market_snapshot` (`{ "symbol": "SPY", "market": "US" }`)
 
 2. **Deterministic Daily Backtest (with fees & stops):**
    ```bash
-   npx crucible-cli backtest SPY --strategy EMA_CROSSOVER --period 5y --market US --json
+   npx crucible-quant-cli backtest SPY --strategy EMA_CROSSOVER --period 5y --market US --json
    ```
    Supported `--strategy` values: `EMA_CROSSOVER`, `SMA_CROSSOVER`, `RSI_MEAN_REVERSION`, `MOMENTUM_BREAKOUT`.
    MCP tool: `run_backtest`
@@ -31,13 +31,13 @@ If the user has connected a broker (Tradier, Alpaca, Zerodha, Dhan, Upstox) at h
 
 1. **Check Portfolio Summary (Read-Only):**
    ```bash
-   npx crucible-cli portfolio --market US --json
+   npx crucible-quant-cli portfolio --market US --json
    ```
    MCP tool: `get_portfolio_summary`
 
 2. **Stage a Human-Approved Rebalance Preview (Never Executes Blindly):**
    ```bash
-   npx crucible-cli rebalance '{"SPY": 60, "QQQ": 40}' --market US --json
+   npx crucible-quant-cli rebalance '{"SPY": 60, "QQQ": 40}' --market US --json
    ```
    MCP tool: `preview_rebalance` — returns estimated BUY/SELL deltas, statutory fees, and a Crucible 2FA approval URL.
 

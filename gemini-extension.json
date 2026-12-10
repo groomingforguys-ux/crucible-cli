@@ -5,7 +5,7 @@
   "mcpServers": {
     "crucible": {
       "command": "npx",
-      "args": ["-y", "crucible-mcp"]
+      "args": ["-y", "crucible-quant-cli", "mcp"]
     }
   }
 }

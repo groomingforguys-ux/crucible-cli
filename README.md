@@ -9,9 +9,9 @@ Deterministic quantitative backtesting, live US (NYSE/NASDAQ) & India (NSE) mark
 Run deterministic backtests and market snapshots immediately with `--json` support:
 
 ```bash
-npx crucible-cli backtest SPY --strategy EMA_CROSSOVER --period 5y --market US
-npx crucible-cli backtest SPY --period 5y --market US --json
-npx crucible-cli snapshot NVDA --market US --json
+npx crucible-quant-cli backtest SPY --strategy EMA_CROSSOVER --period 5y --market US
+npx crucible-quant-cli backtest SPY --period 5y --market US --json
+npx crucible-quant-cli snapshot NVDA --market US --json
 ```
 
 ## Connect to Claude Desktop, Cursor, or Gemini via MCP
@@ -23,7 +23,7 @@ Add to `claude_desktop_config.json`, `.cursor/mcp.json`, or `~/.gemini/settings.
   "mcpServers": {
     "crucible": {
       "command": "npx",
-      "args": ["-y", "crucible-mcp"]
+      "args": ["-y", "crucible-quant-cli", "mcp"]
     }
   }
 }
@@ -45,9 +45,9 @@ Or connect directly over Streamable HTTP: `https://www.cruciblealgo.com/api/mcp/
 Generate a Connection Key at [cruciblealgo.com/mcp](https://www.cruciblealgo.com/mcp), then run:
 
 ```bash
-npx crucible-cli login <your-crucible-api-key>
-npx crucible-cli portfolio --market US --json
-npx crucible-cli rebalance '{"SPY": 60, "QQQ": 40}' --market US --json
+npx crucible-quant-cli login <your-crucible-api-key>
+npx crucible-quant-cli portfolio --market US --json
+npx crucible-quant-cli rebalance '{"SPY": 60, "QQQ": 40}' --market US --json
 ```
 
 ## License

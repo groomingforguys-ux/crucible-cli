@@ -9,7 +9,7 @@ Add the following to your MCP client configuration file (`claude_desktop_config.
   "mcpServers": {
     "crucible": {
       "command": "npx",
-      "args": ["-y", "crucible-mcp"]
+      "args": ["-y", "crucible-quant-cli", "mcp"]
     }
   }
 }
@@ -26,6 +26,6 @@ Or connect directly via Streamable HTTP (no local Node.js required):
 ## Verify Installation
 
 ```bash
-npx crucible-cli status
-npx crucible-cli backtest SPY --strategy EMA_CROSSOVER --period 1y --market US --json
+npx crucible-quant-cli status
+npx crucible-quant-cli backtest SPY --strategy EMA_CROSSOVER --period 1y --market US --json
 ```

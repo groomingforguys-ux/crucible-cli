@@ -1,12 +1,12 @@
 {
-  "name": "crucible-cli",
+  "name": "crucible-quant-cli",
   "version": "0.1.0",
   "description": "Deterministic quant backtesting, market snapshots, human-approved broker rebalancing, and zero-auth MCP server bridge for Claude, Cursor, and Gemini.",
   "type": "module",
   "license": "MIT",
   "bin": {
-    "crucible": "./bin/crucible.mjs",
-    "crucible-mcp": "./bin/crucible-mcp.mjs"
+    "crucible": "bin/crucible.mjs",
+    "crucible-mcp": "bin/crucible-mcp.mjs"
   },
   "files": [
     "bin/",
@@ -39,6 +39,6 @@
   "homepage": "https://www.cruciblealgo.com/mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/groomingforguys-ux/crucible-cli.git"
+    "url": "git+https://github.com/groomingforguys-ux/crucible-cli.git"
   }
 }

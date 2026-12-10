@@ -10,6 +10,6 @@ startCommand:
   commandFunction: |-
     (config) => ({
       command: "npx",
-      args: ["-y", "crucible-mcp"],
+      args: ["-y", "crucible-quant-cli", "mcp"],
       env: config.crucibleApiKey ? { CRUCIBLE_API_KEY: config.crucibleApiKey } : {}
     })

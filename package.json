@@ -1,10 +1,11 @@
 {
   "name": "crucible-quant-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Deterministic quant backtesting, market snapshots, human-approved broker rebalancing, and zero-auth MCP server bridge for Claude, Cursor, and Gemini.",
   "type": "module",
   "license": "MIT",
   "bin": {
+    "crucible-quant-cli": "bin/crucible.mjs",
     "crucible": "bin/crucible.mjs",
     "crucible-mcp": "bin/crucible-mcp.mjs"
   },

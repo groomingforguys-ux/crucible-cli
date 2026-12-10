@@ -3,7 +3,7 @@
   "name": "com.cruciblealgo/crucible-mcp",
   "title": "Crucible Quant & Trading MCP",
   "description": "Deterministic US & India equity/ETF backtesting, live market snapshots, and human-approved broker rebalance previews.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://www.cruciblealgo.com/mcp",
   "repository": {
     "url": "https://github.com/groomingforguys-ux/crucible-cli",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "crucible-quant-cli",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },
